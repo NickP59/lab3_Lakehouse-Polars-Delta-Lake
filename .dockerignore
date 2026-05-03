@@ -1,0 +1,10 @@
+data/
+mlruns/
+__pycache__/
+*.parquet
+*.delta
+*.csv
+*.log
+.venv/
+.git/
+notebooks/ы
